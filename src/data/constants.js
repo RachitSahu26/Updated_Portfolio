@@ -190,7 +190,7 @@ export const skills = [
 export const education = [
   {
     id: 0,
-    img: "https://upload.wikimedia.org/wikipedia/en/7/7c/Makhanlal_Chaturvedi_University_logo.png",
+    img: "https://upload.wikimedia.org/wikipedia/en/7/7c/Makhanlal_Chaturvedi_University_logo.png?raw=true",
     school: "Makhanlal Chaturvedi National University of Journalism and Communication, Bhopal",
     date: "2021 - 2024",
     grade: "8.0 CGPA",
