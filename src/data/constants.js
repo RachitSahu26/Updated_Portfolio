@@ -236,7 +236,25 @@ export const projects = [
     github: "https://github.com/RachitSahu26/CODESOFT",
     webapp: "https://personal-portfolio-2-vrs.netlify.app/",
 
-  },
+  },{
+  id: 12,
+  title: "Movie Web App",
+  date: "January 2025",
+  description:
+    "Developed a movie web application using React that allows users to browse movies, view details, and explore content through a clean and responsive UI. Focused on component-based architecture, routing, and deployment.",
+  image:
+    "https://raw.githubusercontent.com/RachitSahu26/Movie_Web_APP/main/public/preview.png?raw=true",
+  tags: [
+    "ReactJS",
+    "JavaScript",
+    "CSS",
+    "API Integration"
+  ],
+  category: "web app",
+  github: "https://github.com/RachitSahu26/Movie_Web_APP",
+  webapp: "https://vrs-movie-app.vercel.app/"
+}
+
   //  {
   //   id: 9,
   //   title: "Code Editor",
