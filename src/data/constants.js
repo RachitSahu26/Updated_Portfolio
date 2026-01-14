@@ -243,7 +243,7 @@ export const projects = [
   description:
     "Developed a movie web application using React that allows users to browse movies, view details, and explore content through a clean and responsive UI. Focused on component-based architecture, routing, and deployment.",
   image:
-    "https://raw.githubusercontent.com/RachitSahu26/Movie_Web_APP/main/public/preview.png?raw=true",
+    "https://github.com/RachitSahu26/Movie_Web_APP/blob/main/preview.png?raw=true",
   tags: [
     "ReactJS",
     "JavaScript",
